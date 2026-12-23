@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c35">
+  <title>SRADDHAN CS | Scilab Computing Lab</title>
+  <link rel="stylesheet" href="scilab.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../" aria-label="SRADDHAN CS portal">
+      <span class="brand-mark">∑</span>
+      <span><b>SRADDHAN CS</b><small>SCIENTIFIC COMPUTING</small></span>
+    </a>
+    <div class="top-actions">
+      <span class="status"><i></i> Workspace ready</span>
+      <a class="back-link" href="../#student">Back to portal</a>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">SCIENTIFIC COMPUTING APPLICATIONS</p>
+        <h1>Scilab Computing Lab</h1>
+        <p class="subtitle">A browser-based workspace for numerical mathematics, scientific programming and computational experiments.</p>
+      </div>
+      <div class="version-chip">STAGE 1 · WORKSPACE FOUNDATION</div>
+    </section>
+
+    <nav class="toolbar" aria-label="Workspace actions">
+      <button class="primary" id="runBtn" title="Execution will be enabled when the browser Scilab engine is connected">▶ Run</button>
+      <button id="newBtn">＋ New</button>
+      <button id="openBtn">Open .sce</button>
+      <button id="saveBtn">Save locally</button>
+      <button id="downloadBtn">Download .sce</button>
+      <button id="clearBtn">Clear console</button>
+      <input type="file" id="fileInput" accept=".sce,.sci,.txt" hidden>
+      <span class="spacer"></span>
+      <span class="engine-pill"><span class="engine-dot"></span> Engine: not connected</span>
+    </nav>
+
+    <section class="workspace">
+      <aside class="sidebar">
+        <div class="side-heading">EXPLORER</div>
+        <button class="side-item active" data-view="editor">▤ <span>Code editor</span></button>
+        <button class="side-item" data-view="examples">▣ <span>Example library</span></button>
+        <button class="side-item" data-view="guide">ⓘ <span>Scilab quick guide</span></button>
+        <div class="side-heading library-heading">STARTER PROGRAMS</div>
+        <button class="example-link" data-example="hello">01 · Hello Scilab</button>
+        <button class="example-link" data-example="matrix">02 · Matrix operations</button>
+        <button class="example-link" data-example="root">03 · Bisection method</button>
+        <button class="example-link" data-example="plot">04 · Plot a function</button>
+        <div class="sidebar-note">
+          <b>Stage 1 note</b>
+          <p>Editor, file handling and examples are ready. Genuine Scilab execution is not enabled until the WebAssembly engine is integrated and tested.</p>
+        </div>
+      </aside>
+
+      <section class="main-panel">
+        <div class="tabbar">
+          <div class="file-tab"><span class="file-icon">S</span><span id="fileNameTab">untitled.sce</span><span class="tab-close">●</span></div>
+          <span class="language-label">SCILAB</span>
+        </div>
+        <div class="editor-heading">
+          <label for="codeEditor">PROGRAM EDITOR</label>
+          <span id="lineCount">1 line</span>
+        </div>
+        <div class="editor-wrap">
+          <pre id="lineNumbers" aria-hidden="true">1</pre>
+          <textarea id="codeEditor" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Scilab code editor">// SRADDHAN CS - Scilab Computing Lab
+// Stage 1 workspace preview
+// Select a starter program from the left panel.
+
+clc;
+disp("Welcome to SRADDHAN CS Scilab Lab");
+
+a = 2;
+b = 3;
+result = a^2 + b^2;
+
+disp(result);</textarea>
+        </div>
+        <div class="editor-footer"><span>Scilab script · .sce</span><span>Local workspace</span></div>
+        <section class="console">
+          <div class="console-title"><b>CONSOLE / OUTPUT</b><button id="consoleClear">Clear</button></div>
+          <div id="consoleOutput" class="console-output">
+            <p class="muted">SRADDHAN CS · Scilab Computing Lab</p>
+            <p>Workspace initialized successfully.</p>
+            <p class="warning">Execution engine is not connected in Stage 1. The Run action is intentionally disabled; no results are simulated.</p>
+            <p class="prompt">scilab &gt;</p>
+          </div>
+        </section>
+      </section>
+    </section>
+
+    <section class="info-grid">
+      <article class="info-card"><span>01</span><h3>Write Scilab code</h3><p>Edit scripts using Scilab syntax and starter examples.</p></article>
+      <article class="info-card"><span>02</span><h3>Manage .sce files</h3><p>Open local scripts, save drafts in this browser and download files.</p></article>
+      <article class="info-card"><span>03</span><h3>Connect the engine</h3><p>Next stage: integrate and validate a real browser-based Scilab runtime.</p></article>
+    </section>
+    <footer>© SRADDHAN CS · Learning · Scientific Computing · Research</footer>
+  </main>
+  <script src="scilab.js"></script>
+</body>
+</html>
